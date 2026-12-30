@@ -16,7 +16,9 @@ SELECT SUM(Sales) AS total_revenue
 FROM retail_sales;
 
 -- 4. Monthly Revenue Trend
-SELECT strftime('%Y-%m', "Order Date") AS month,
+-- Order Date is text such as 11/8/2016, which strftime cannot read.
+SELECT substr("Order Date", -4) || '-' ||
+         printf('%02d', substr("Order Date", 1, instr("Order Date", '/') - 1)) AS month,
        SUM(Sales) AS monthly_revenue
 FROM retail_sales
 GROUP BY month
