@@ -2,6 +2,8 @@
 
 Which products can take a discount? An analysis of 9,994 order lines from the Superstore sample dataset (2014 to 2017) with SQL, Python and Power BI.
 
+**[Read the write-up and explore the chart](https://aman-singh-portfolio.amansinghdata.workers.dev/work/superstore-sales-analysis/)** on my portfolio.
+
 ## Findings
 
 - **Set discount limits by product type.** At 20% off, supplies, storage and tables lose money. Paper, binders and labels break even near 48%.
